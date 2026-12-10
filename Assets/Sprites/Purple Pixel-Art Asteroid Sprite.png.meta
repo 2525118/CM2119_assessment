@@ -1,0 +1,1755 @@
+fileFormatVersion: 2
+guid: c2f5039ac64d4574eaf5ee56803ae460
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2096825772016861243
+    second: Purple Pixel-Art Asteroid Sprite_0
+  - first:
+      213: 1870144691430409039
+    second: Purple Pixel-Art Asteroid Sprite_1
+  - first:
+      213: 434597394163863171
+    second: Purple Pixel-Art Asteroid Sprite_2
+  - first:
+      213: -7847329096256838498
+    second: Purple Pixel-Art Asteroid Sprite_3
+  - first:
+      213: 1629233330436152305
+    second: Purple Pixel-Art Asteroid Sprite_4
+  - first:
+      213: -3294994554400482559
+    second: Purple Pixel-Art Asteroid Sprite_5
+  - first:
+      213: 5426089944870094347
+    second: Purple Pixel-Art Asteroid Sprite_6
+  - first:
+      213: -5356471820163488406
+    second: Purple Pixel-Art Asteroid Sprite_7
+  - first:
+      213: -5534389599111330880
+    second: Purple Pixel-Art Asteroid Sprite_8
+  - first:
+      213: 5611961327151702142
+    second: Purple Pixel-Art Asteroid Sprite_9
+  - first:
+      213: 7281074206979099491
+    second: Purple Pixel-Art Asteroid Sprite_10
+  - first:
+      213: -2326571516100153233
+    second: Purple Pixel-Art Asteroid Sprite_11
+  - first:
+      213: -4345877713592878527
+    second: Purple Pixel-Art Asteroid Sprite_12
+  - first:
+      213: 5869856628117993109
+    second: Purple Pixel-Art Asteroid Sprite_13
+  - first:
+      213: -6301772837585664405
+    second: Purple Pixel-Art Asteroid Sprite_14
+  - first:
+      213: 8091162667485629077
+    second: Purple Pixel-Art Asteroid Sprite_15
+  - first:
+      213: -8732460026432019720
+    second: Purple Pixel-Art Asteroid Sprite_16
+  - first:
+      213: 6479208456827616969
+    second: Purple Pixel-Art Asteroid Sprite_17
+  - first:
+      213: 1306939284142058964
+    second: Purple Pixel-Art Asteroid Sprite_18
+  - first:
+      213: 8681140594352898464
+    second: Purple Pixel-Art Asteroid Sprite_19
+  - first:
+      213: -599928044536704515
+    second: Purple Pixel-Art Asteroid Sprite_20
+  - first:
+      213: -7345342569889025178
+    second: Purple Pixel-Art Asteroid Sprite_21
+  - first:
+      213: 2848187651654120398
+    second: Purple Pixel-Art Asteroid Sprite_22
+  - first:
+      213: 7347740328318910245
+    second: Purple Pixel-Art Asteroid Sprite_23
+  - first:
+      213: 1139954067199910023
+    second: Purple Pixel-Art Asteroid Sprite_24
+  - first:
+      213: -8655573385814355221
+    second: Purple Pixel-Art Asteroid Sprite_25
+  - first:
+      213: -1167176332172725990
+    second: Purple Pixel-Art Asteroid Sprite_26
+  - first:
+      213: -1158120834014705970
+    second: Purple Pixel-Art Asteroid Sprite_27
+  - first:
+      213: -654240283070450695
+    second: Purple Pixel-Art Asteroid Sprite_28
+  - first:
+      213: 8294387072114737248
+    second: Purple Pixel-Art Asteroid Sprite_29
+  - first:
+      213: -7516940854513298372
+    second: Purple Pixel-Art Asteroid Sprite_30
+  - first:
+      213: 4715169181918347747
+    second: Purple Pixel-Art Asteroid Sprite_31
+  - first:
+      213: -8845195137418484600
+    second: Purple Pixel-Art Asteroid Sprite_32
+  - first:
+      213: -7334024294758412769
+    second: Purple Pixel-Art Asteroid Sprite_33
+  - first:
+      213: -8936854627925590842
+    second: Purple Pixel-Art Asteroid Sprite_34
+  - first:
+      213: 4735944313895592507
+    second: Purple Pixel-Art Asteroid Sprite_35
+  - first:
+      213: 9137621500108619729
+    second: Purple Pixel-Art Asteroid Sprite_36
+  - first:
+      213: 2851030863467299673
+    second: Purple Pixel-Art Asteroid Sprite_37
+  - first:
+      213: -2681026906200302371
+    second: Purple Pixel-Art Asteroid Sprite_38
+  - first:
+      213: 8833326878303777867
+    second: Purple Pixel-Art Asteroid Sprite_39
+  - first:
+      213: 5659369566549993636
+    second: Purple Pixel-Art Asteroid Sprite_40
+  - first:
+      213: -7938448095796694460
+    second: Purple Pixel-Art Asteroid Sprite_41
+  - first:
+      213: -3435105352873285140
+    second: Purple Pixel-Art Asteroid Sprite_42
+  - first:
+      213: 5223413381504125802
+    second: Purple Pixel-Art Asteroid Sprite_43
+  - first:
+      213: 8709341181887484594
+    second: Purple Pixel-Art Asteroid Sprite_44
+  - first:
+      213: 5975868706106413775
+    second: Purple Pixel-Art Asteroid Sprite_45
+  - first:
+      213: 1963276957421779109
+    second: Purple Pixel-Art Asteroid Sprite_46
+  - first:
+      213: -3773675121036958315
+    second: Purple Pixel-Art Asteroid Sprite_47
+  - first:
+      213: 6914428894402352544
+    second: Purple Pixel-Art Asteroid Sprite_48
+  - first:
+      213: 6732908983033653749
+    second: Purple Pixel-Art Asteroid Sprite_49
+  - first:
+      213: -4845281574697440024
+    second: Purple Pixel-Art Asteroid Sprite_50
+  - first:
+      213: -197227691511774382
+    second: Purple Pixel-Art Asteroid Sprite_51
+  - first:
+      213: -2771455105203505632
+    second: Purple Pixel-Art Asteroid Sprite_52
+  - first:
+      213: 5146486113417563460
+    second: Purple Pixel-Art Asteroid Sprite_53
+  - first:
+      213: 7795533715014402986
+    second: Purple Pixel-Art Asteroid Sprite_54
+  - first:
+      213: -3696182167964365892
+    second: Purple Pixel-Art Asteroid Sprite_55
+  - first:
+      213: -7226546771819792301
+    second: Purple Pixel-Art Asteroid Sprite_56
+  - first:
+      213: -3393067119731550750
+    second: Purple Pixel-Art Asteroid Sprite_57
+  - first:
+      213: -6491039938396580742
+    second: Purple Pixel-Art Asteroid Sprite_58
+  - first:
+      213: 3361747276486718642
+    second: Purple Pixel-Art Asteroid Sprite_59
+  - first:
+      213: 4607307917804615355
+    second: Purple Pixel-Art Asteroid Sprite_60
+  - first:
+      213: -4870071954746281890
+    second: Purple Pixel-Art Asteroid Sprite_61
+  - first:
+      213: 2296051996541984741
+    second: Purple Pixel-Art Asteroid Sprite_62
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_0
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 1165
+        width: 103
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3003f02eeb691d10800000000000000
+      internalID: 2096825772016861243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_1
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 1108
+        width: 290
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f43ca4b30b614f910800000000000000
+      internalID: 1870144691430409039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_2
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 0
+        width: 1200
+        height: 1156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e82730700080600800000000000000
+      internalID: 434597394163863171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_3
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 1084
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e94260e83cfa81390800000000000000
+      internalID: -7847329096256838498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_4
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 989
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb9fdcf4133c9610800000000000000
+      internalID: 1629233330436152305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_5
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 888
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10bdc1019e3d542d0800000000000000
+      internalID: -3294994554400482559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_6
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 864
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b060d436e085d4b40800000000000000
+      internalID: 5426089944870094347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_7
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 841
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a65e3c5624df9a5b0800000000000000
+      internalID: -5356471820163488406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_8
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 828
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c34a586bf5e133b0800000000000000
+      internalID: -5534389599111330880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_9
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 829
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e706b16f711b1ed40800000000000000
+      internalID: 5611961327151702142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_10
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 670
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b8f3a1a629b0560800000000000000
+      internalID: 7281074206979099491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_11
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 655
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f60fe46688b56bfd0800000000000000
+      internalID: -2326571516100153233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_12
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 620
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14a7204be3750b3c0800000000000000
+      internalID: -4345877713592878527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_13
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 616
+        width: 13
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 596f171e08be57150800000000000000
+      internalID: 5869856628117993109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_14
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 559
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6640801efa9b88a0800000000000000
+      internalID: -6301772837585664405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_15
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 556
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59a0267c395994070800000000000000
+      internalID: 8091162667485629077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_16
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 566
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f2a83d5fd110d680800000000000000
+      internalID: -8732460026432019720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_17
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 517
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cebaee53c5cae950800000000000000
+      internalID: 6479208456827616969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_18
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 497
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd6a4eba5e232210800000000000000
+      internalID: 1306939284142058964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_19
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 485
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1c0ab306b997870800000000000000
+      internalID: 8681140594352898464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_20
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 452
+        width: 17
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df1589e3f90aca7f0800000000000000
+      internalID: -599928044536704515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_21
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 487
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 663b53899d9101a90800000000000000
+      internalID: -7345342569889025178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_22
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 458
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec37f7e249bc68720800000000000000
+      internalID: 2848187651654120398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_23
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 307
+        width: 122
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52fb24b06ea68f560800000000000000
+      internalID: 7347740328318910245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_24
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 420
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78066b33f2ee1df00800000000000000
+      internalID: 1139954067199910023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_25
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 325
+        width: 43
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be2d5336dd931e780800000000000000
+      internalID: -8655573385814355221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_26
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 375
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a11f9925f4b5dcfe0800000000000000
+      internalID: -1167176332172725990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_27
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 307
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec60399cc378defe0800000000000000
+      internalID: -1158120834014705970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_28
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 291
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f3b5d9cdebabe6f0800000000000000
+      internalID: -654240283070450695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_29
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 276
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 060cdf6b8159b1370800000000000000
+      internalID: 8294387072114737248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_30
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 204
+        width: 51
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c341d198e167ea790800000000000000
+      internalID: -7516940854513298372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_31
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 189
+        width: 70
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e1cc109365af6140800000000000000
+      internalID: 4715169181918347747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_32
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 224
+        width: 27
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 884a829e2ed8f3580800000000000000
+      internalID: -8845195137418484600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_33
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 184
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e07d0e2cf483a90800000000000000
+      internalID: -7334024294758412769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_34
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 189
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cc703db01ae9f380800000000000000
+      internalID: -8936854627925590842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_35
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 137
+        width: 33
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3227c9e24479b140800000000000000
+      internalID: 4735944313895592507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_36
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 184
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df32f5575a5fce70800000000000000
+      internalID: 9137621500108619729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_37
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 163
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 953c4a40775e09720800000000000000
+      internalID: 2851030863467299673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_38
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 177
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc9aa6cb341bcad0800000000000000
+      internalID: -2681026906200302371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_39
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 112
+        width: 56
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b44f43eaef7469a70800000000000000
+      internalID: 8833326878303777867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_40
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 161
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a86edad2ae1a8e40800000000000000
+      internalID: 5659369566549993636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_41
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 167
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442792e3487f4d190800000000000000
+      internalID: -7938448095796694460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_42
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 163
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce9e1fba1ed0450d0800000000000000
+      internalID: -3435105352873285140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_43
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 151
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b439fabca4d7840800000000000000
+      internalID: 5223413381504125802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_44
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 112
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b2951e29abcdd870800000000000000
+      internalID: 8709341181887484594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_45
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 112
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc298db3dec8ee250800000000000000
+      internalID: 5975868706106413775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_46
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 120
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a8b5daadf5fe3b10800000000000000
+      internalID: 1963276957421779109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_47
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 98
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 595ecd0a87631abc0800000000000000
+      internalID: -3773675121036958315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_48
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 64
+        width: 59
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a59c8bf17cf4ff50800000000000000
+      internalID: 6914428894402352544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_49
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 103
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f9e1ce2c09107d50800000000000000
+      internalID: 6732908983033653749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_50
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 82
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ece967441a12ccb0800000000000000
+      internalID: -4845281574697440024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_51
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 80
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2530293a57e434df0800000000000000
+      internalID: -197227691511774382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_52
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 84
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 026f66ff340d989d0800000000000000
+      internalID: -2771455105203505632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_53
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 64
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d0cb75addfb6740800000000000000
+      internalID: 5146486113417563460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_54
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 50
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa3c30e7c9c4f2c60800000000000000
+      internalID: 7795533715014402986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_55
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 56
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbbc955c6e584bcc0800000000000000
+      internalID: -3696182167964365892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_56
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 74
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3587fe8bff526bb90800000000000000
+      internalID: -7226546771819792301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_57
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 64
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e5d75d8e6769e0d0800000000000000
+      internalID: -3393067119731550750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_58
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 55
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a749ff821913be5a0800000000000000
+      internalID: -6491039938396580742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_59
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 47
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b4b0af265357ae20800000000000000
+      internalID: 3361747276486718642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_60
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 47
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb6b693042270ff30800000000000000
+      internalID: 4607307917804615355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_61
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 31
+        width: 12
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5071c22c570a6cb0800000000000000
+      internalID: -4870071954746281890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Pixel-Art Asteroid Sprite_62
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 43
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ef16b730273ddf10800000000000000
+      internalID: 2296051996541984741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Purple Pixel-Art Asteroid Sprite_0: 2096825772016861243
+      Purple Pixel-Art Asteroid Sprite_1: 1870144691430409039
+      Purple Pixel-Art Asteroid Sprite_10: 7281074206979099491
+      Purple Pixel-Art Asteroid Sprite_11: -2326571516100153233
+      Purple Pixel-Art Asteroid Sprite_12: -4345877713592878527
+      Purple Pixel-Art Asteroid Sprite_13: 5869856628117993109
+      Purple Pixel-Art Asteroid Sprite_14: -6301772837585664405
+      Purple Pixel-Art Asteroid Sprite_15: 8091162667485629077
+      Purple Pixel-Art Asteroid Sprite_16: -8732460026432019720
+      Purple Pixel-Art Asteroid Sprite_17: 6479208456827616969
+      Purple Pixel-Art Asteroid Sprite_18: 1306939284142058964
+      Purple Pixel-Art Asteroid Sprite_19: 8681140594352898464
+      Purple Pixel-Art Asteroid Sprite_2: 434597394163863171
+      Purple Pixel-Art Asteroid Sprite_20: -599928044536704515
+      Purple Pixel-Art Asteroid Sprite_21: -7345342569889025178
+      Purple Pixel-Art Asteroid Sprite_22: 2848187651654120398
+      Purple Pixel-Art Asteroid Sprite_23: 7347740328318910245
+      Purple Pixel-Art Asteroid Sprite_24: 1139954067199910023
+      Purple Pixel-Art Asteroid Sprite_25: -8655573385814355221
+      Purple Pixel-Art Asteroid Sprite_26: -1167176332172725990
+      Purple Pixel-Art Asteroid Sprite_27: -1158120834014705970
+      Purple Pixel-Art Asteroid Sprite_28: -654240283070450695
+      Purple Pixel-Art Asteroid Sprite_29: 8294387072114737248
+      Purple Pixel-Art Asteroid Sprite_3: -7847329096256838498
+      Purple Pixel-Art Asteroid Sprite_30: -7516940854513298372
+      Purple Pixel-Art Asteroid Sprite_31: 4715169181918347747
+      Purple Pixel-Art Asteroid Sprite_32: -8845195137418484600
+      Purple Pixel-Art Asteroid Sprite_33: -7334024294758412769
+      Purple Pixel-Art Asteroid Sprite_34: -8936854627925590842
+      Purple Pixel-Art Asteroid Sprite_35: 4735944313895592507
+      Purple Pixel-Art Asteroid Sprite_36: 9137621500108619729
+      Purple Pixel-Art Asteroid Sprite_37: 2851030863467299673
+      Purple Pixel-Art Asteroid Sprite_38: -2681026906200302371
+      Purple Pixel-Art Asteroid Sprite_39: 8833326878303777867
+      Purple Pixel-Art Asteroid Sprite_4: 1629233330436152305
+      Purple Pixel-Art Asteroid Sprite_40: 5659369566549993636
+      Purple Pixel-Art Asteroid Sprite_41: -7938448095796694460
+      Purple Pixel-Art Asteroid Sprite_42: -3435105352873285140
+      Purple Pixel-Art Asteroid Sprite_43: 5223413381504125802
+      Purple Pixel-Art Asteroid Sprite_44: 8709341181887484594
+      Purple Pixel-Art Asteroid Sprite_45: 5975868706106413775
+      Purple Pixel-Art Asteroid Sprite_46: 1963276957421779109
+      Purple Pixel-Art Asteroid Sprite_47: -3773675121036958315
+      Purple Pixel-Art Asteroid Sprite_48: 6914428894402352544
+      Purple Pixel-Art Asteroid Sprite_49: 6732908983033653749
+      Purple Pixel-Art Asteroid Sprite_5: -3294994554400482559
+      Purple Pixel-Art Asteroid Sprite_50: -4845281574697440024
+      Purple Pixel-Art Asteroid Sprite_51: -197227691511774382
+      Purple Pixel-Art Asteroid Sprite_52: -2771455105203505632
+      Purple Pixel-Art Asteroid Sprite_53: 5146486113417563460
+      Purple Pixel-Art Asteroid Sprite_54: 7795533715014402986
+      Purple Pixel-Art Asteroid Sprite_55: -3696182167964365892
+      Purple Pixel-Art Asteroid Sprite_56: -7226546771819792301
+      Purple Pixel-Art Asteroid Sprite_57: -3393067119731550750
+      Purple Pixel-Art Asteroid Sprite_58: -6491039938396580742
+      Purple Pixel-Art Asteroid Sprite_59: 3361747276486718642
+      Purple Pixel-Art Asteroid Sprite_6: 5426089944870094347
+      Purple Pixel-Art Asteroid Sprite_60: 4607307917804615355
+      Purple Pixel-Art Asteroid Sprite_61: -4870071954746281890
+      Purple Pixel-Art Asteroid Sprite_62: 2296051996541984741
+      Purple Pixel-Art Asteroid Sprite_7: -5356471820163488406
+      Purple Pixel-Art Asteroid Sprite_8: -5534389599111330880
+      Purple Pixel-Art Asteroid Sprite_9: 5611961327151702142
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

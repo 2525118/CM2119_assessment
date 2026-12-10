@@ -1,0 +1,507 @@
+fileFormatVersion: 2
+guid: 368708d91703931439fd6a79bf913326
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3177164701889235136
+    second: Pixel-Art Flame Sprite_0
+  - first:
+      213: -2626191446912794148
+    second: Pixel-Art Flame Sprite_1
+  - first:
+      213: 4349776608747288620
+    second: Pixel-Art Flame Sprite_2
+  - first:
+      213: -7923266079015668017
+    second: Pixel-Art Flame Sprite_3
+  - first:
+      213: 736488667054832296
+    second: Pixel-Art Flame Sprite_4
+  - first:
+      213: 7963802327007810585
+    second: Pixel-Art Flame Sprite_5
+  - first:
+      213: -4310710437677776805
+    second: Pixel-Art Flame Sprite_6
+  - first:
+      213: -3640876136374188739
+    second: Pixel-Art Flame Sprite_7
+  - first:
+      213: -2807088440001010804
+    second: Pixel-Art Flame Sprite_8
+  - first:
+      213: -5215709327554894850
+    second: Pixel-Art Flame Sprite_9
+  - first:
+      213: -1170244476306259880
+    second: Pixel-Art Flame Sprite_10
+  - first:
+      213: 2553202029678312774
+    second: Pixel-Art Flame Sprite_11
+  - first:
+      213: 2014664920619991840
+    second: Pixel-Art Flame Sprite_12
+  - first:
+      213: 7970114659008605143
+    second: Pixel-Art Flame Sprite_13
+  - first:
+      213: -6900827375886863837
+    second: Pixel-Art Flame Sprite_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel-Art Flame Sprite_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1067
+        height: 996
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0477bf6798178e3d0800000000000000
+      internalID: -3177164701889235136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Flame Sprite_1
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 423
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd1089e0bc4ed8bd0800000000000000
+      internalID: -2626191446912794148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Flame Sprite_2
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 423
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c287fa097c28d5c30800000000000000
+      internalID: 4349776608747288620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Flame Sprite_3
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 191
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc67e5bfa77ea0290800000000000000
+      internalID: -7923266079015668017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Flame Sprite_4
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 191
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa77e46a88883a00800000000000000
+      internalID: 736488667054832296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Flame Sprite_5
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 141
+        width: 531
+        height: 861
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 914dabab50c158e60800000000000000
+      internalID: 7963802327007810585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Flame Sprite_6
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 139
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50c5a032b74d24c0800000000000000
+      internalID: -4310710437677776805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Flame Sprite_7
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 231
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d354834b172097dc0800000000000000
+      internalID: -3640876136374188739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Flame Sprite_8
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 230
+        width: 35
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8362a8bfe73b09d0800000000000000
+      internalID: -2807088440001010804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Flame Sprite_9
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 191
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef3266720041e97b0800000000000000
+      internalID: -5215709327554894850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Flame Sprite_10
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 676
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 850076959d472cfe0800000000000000
+      internalID: -1170244476306259880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Flame Sprite_11
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 251
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d38c2f7bbce6320800000000000000
+      internalID: 2553202029678312774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Flame Sprite_12
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 191
+        width: 66
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 023cef6321785fb10800000000000000
+      internalID: 2014664920619991840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Flame Sprite_13
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 341
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7db675d0e098b9e60800000000000000
+      internalID: 7970114659008605143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Flame Sprite_14
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 111
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 322f8f350165b30a0800000000000000
+      internalID: -6900827375886863837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel-Art Flame Sprite_0: -3177164701889235136
+      Pixel-Art Flame Sprite_1: -2626191446912794148
+      Pixel-Art Flame Sprite_10: -1170244476306259880
+      Pixel-Art Flame Sprite_11: 2553202029678312774
+      Pixel-Art Flame Sprite_12: 2014664920619991840
+      Pixel-Art Flame Sprite_13: 7970114659008605143
+      Pixel-Art Flame Sprite_14: -6900827375886863837
+      Pixel-Art Flame Sprite_2: 4349776608747288620
+      Pixel-Art Flame Sprite_3: -7923266079015668017
+      Pixel-Art Flame Sprite_4: 736488667054832296
+      Pixel-Art Flame Sprite_5: 7963802327007810585
+      Pixel-Art Flame Sprite_6: -4310710437677776805
+      Pixel-Art Flame Sprite_7: -3640876136374188739
+      Pixel-Art Flame Sprite_8: -2807088440001010804
+      Pixel-Art Flame Sprite_9: -5215709327554894850
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
